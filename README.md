@@ -51,7 +51,7 @@ A local quantitative research terminal. Build portfolio strategies, explore allo
 <details>
 <summary>Sources &amp; capabilities</summary>
 <p>Histories, metadata, available revisions, data health diagnostics and computed pandas indicators, decoupled from downstream applications.</p>
-<p>FRED/ALFRED, ECB, BIS, Eurostat, World Bank, Yahoo Finance, DBnomics, INSEE and EIA.</p>
+<p>FRED / ALFRED, ECB, BIS, Eurostat, World Bank, Yahoo Finance, DBnomics, INSEE and EIA.</p>
 </details>
 
 </td>
