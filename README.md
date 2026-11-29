@@ -46,7 +46,7 @@ A local quantitative research terminal. Build portfolio strategies, explore allo
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/financial-data-dark.svg">
   <img src="assets/projects/financial-data-light.svg" alt="Architecture diagram: macro and market data providers feed local DuckDB storage, exposed through Python and a CLI." width="100%">
 </picture>
-<p>Macro &amp; market data infrastructure. Collect, validate and serve time series from a reusable local store.</p>
+<p>A local macro &amp; market data layer. Collect, validate and serve time series from a reusable store.</p>
 <p><strong>Python · DuckDB · pandas</strong><br><sub>Provider APIs → local storage → research tools</sub></p>
 <details>
 <summary>Sources &amp; capabilities</summary>
@@ -64,7 +64,7 @@ A local quantitative research terminal. Build portfolio strategies, explore allo
 <p><strong>TypeScript · Ollama · SQLite</strong><br><sub>React / Vite / Playwright</sub></p>
 <details>
 <summary>Scope &amp; observability</summary>
-<p>Synthetic Git and documentation workflows, skills loading, SQLite run history, token metrics and local hardware monitoring. Real-project automation remains gated.</p>
+<p>Synthetic Git and docs workflows, skills loading, SQLite run history, token metrics and local hardware monitoring. Real-project automation remains gated.</p>
 </details>
 
 </td>
