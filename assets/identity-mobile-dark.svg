@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="title desc">
+<title id="title">Maxime Farré</title>
+<desc id="desc">Finance, data &amp; systems. Personal technology portfolio.</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="639" height="259" rx="16" fill="#101c22" stroke="#2d444d"/>
+<text x="34" y="47" fill="#a5bbc1" font-size="15" font-weight="500" letter-spacing="3">PERSONAL PORTFOLIO</text>
+<text x="34" y="126" fill="#edf5f5" font-size="59" font-weight="600" letter-spacing="-3">Maxime Farré</text>
+<text x="34" y="178" fill="#a5bbc1" font-size="29" font-weight="400" >Finance, data &amp; systems.</text>
+<path d="M34 224H106" fill="none" stroke="#64d9b7" stroke-width="3" />
+<text x="552" y="47" fill="#64d9b7" font-size="18" font-weight="600" >MF /</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="416" viewBox="0 0 600 416" role="img" aria-labelledby="title desc">
+<title id="title">Patrimoine App — scope</title>
+<desc id="desc">Accounts, investments and cash flows connect to a local wealth overview. Concept diagram only; no personal financial data or interface mockup.</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="599" height="415" rx="10" fill="#f4f7f8" stroke="#cfdddf"/>
+<text x="32" y="42" fill="#526972" font-size="15" font-weight="500" letter-spacing="2">PERSONAL FINANCE</text>
+<path d="M32 66H568" fill="none" stroke="#cfdddf" stroke-width="2" />
+<path d="M32 362H568" fill="none" stroke="#cfdddf" stroke-width="2" />
+<text x="32" y="390" fill="#526972" font-size="16" font-weight="400" >LOCAL-FIRST / NO PERSONAL DATA SHOWN</text>
+<rect x="32" y="108" width="166" height="70" rx="12" fill="#f4f7f8" stroke="#cfdddf"/>
+<text x="115" y="151" fill="#142b33" font-size="21" font-weight="500" text-anchor="middle">Accounts</text>
+<path d="M115 178L300 252" fill="none" stroke="#cfdddf" stroke-width="2" />
+<rect x="217" y="108" width="166" height="70" rx="12" fill="#f4f7f8" stroke="#cfdddf"/>
+<text x="300" y="151" fill="#142b33" font-size="21" font-weight="500" text-anchor="middle">Investments</text>
+<path d="M300 178L300 252" fill="none" stroke="#cfdddf" stroke-width="2" />
+<rect x="402" y="108" width="166" height="70" rx="12" fill="#f4f7f8" stroke="#cfdddf"/>
+<text x="485" y="151" fill="#142b33" font-size="21" font-weight="500" text-anchor="middle">Cash flows</text>
+<path d="M485 178L300 252" fill="none" stroke="#cfdddf" stroke-width="2" />
+<rect x="167" y="252" width="266" height="66" rx="12" fill="#e0eeea" stroke="#087c68"/>
+<text x="300" y="293" fill="#087c68" font-size="25" font-weight="500" text-anchor="middle">Wealth overview</text>
+</g>
+</svg>
