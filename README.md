@@ -1,224 +1,135 @@
-<!-- GitHub profile README — MaximeFARRE -->
-
-<div align="center">
-
-# Maxime Farré
-
-**Financial Engineering Student · ESILV Paris**
-Assistant Portfolio Manager at **Acer Finance** · Co-founder of **[Occifloc](https://occifloc.fr)**
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxime-farre/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1F2328?style=flat-square&logo=vercel&logoColor=white)](https://maxime-farre.xyz)
-[![Email](https://img.shields.io/badge/Email-57606A?style=flat-square&logo=gmail&logoColor=white)](mailto:maxime@maxime-farre.xyz)
-
-</div>
-
-<br>
-
----
-
-I study **Financial Engineering at ESILV Paris** and currently work as an **Assistant Portfolio Manager (intern) at Acer Finance** in asset management and multi-management—focusing on fund selection, asset allocation, risk analysis, backtesting, and financial process automation.
-
-Alongside my studies, I co-founded **[Occifloc](https://occifloc.fr)**, a B2B textile customization company, where I build operational software tools for real business workflows. Outside work, I build quantitative research engines, local financial data pipelines, and experimental local AI agent workflows.
-
-<br>
-
----
-
-## About
-
-* **Education** — Financial Engineering Student (*Ingénierie Financière*), ESILV Paris
-* **Current Role** — Assistant Portfolio Manager (Intern), **Acer Finance** · Asset Management & Multi-Management
-* **Entrepreneurship** — Co-founder, **[Occifloc](https://occifloc.fr)** · B2B textile customization & internal business software
-* **Languages & Certifications** — French (native) · English (professional) · AMF Certification
-* **Location** — Paris, France
-
-<br>
-
----
-
-## Currently Working On
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| **[Portfolio-Engine](https://github.com/MaximeFARRE/Portfolio-Engine)** | Local quantitative portfolio research, optimization & validation engine (V2) | Active |
-| **[Financial-Data-Engine](https://github.com/MaximeFARRE/Financial-Data-Engine)** | Reusable local Python + DuckDB macro & market data infrastructure | Active |
-| **[agent-lab](https://github.com/MaximeFARRE/agent-lab)** | Local sandbox for autonomous AI agents, workflows, and hardware/token tracking | Experimental (V0.3) |
-| **[vibe-coding-reference](https://github.com/MaximeFARRE/vibe-coding-reference)** | Methods and skills-based workflows for reliable AI-assisted development | Refactoring |
-| **Numerus** *(Private — Occifloc)* | Internal ERP & CRM for quotes, orders, production, and commercial automation | Active |
-
-<br>
-
----
-
-## Selected Projects
-
-### Quantitative Finance & Financial Data
-
-**[Portfolio-Engine](https://github.com/MaximeFARRE/Portfolio-Engine)** · Python / FastAPI / React & TypeScript
-
-Local quantitative portfolio research engine (V2) for long-only backtesting, portfolio optimization (`skfolio`), constrained parameter and strategy search (`Optuna`), walk-forward analysis, stress tests, bootstrap validation, and overfitting controls. Accessible via Python API, CLI, HTTP API, SQLite experiment registry, and a React web interface; built on top of `Financial-Data-Engine`.
-
-`Python` `FastAPI` `skfolio` `Optuna` `pandas` `SQLite` `React` `TypeScript`
-
-<br>
-
-**[Financial-Data-Engine](https://github.com/MaximeFARRE/Financial-Data-Engine)** · Python / DuckDB
-
-Local, reusable Python library for collecting, storing, validating, and serving financial and macroeconomic time series from FRED/ALFRED, ECB, BIS, Eurostat, World Bank, Yahoo Finance, DBnomics, INSEE, and EIA. Manages histories, metadata, available revisions, data health diagnostics, and computed pandas indicators without coupling downstream apps to provider APIs.
-
-`Python` `DuckDB` `pandas` `Macro & Market Data` `CLI`
-
-<br>
-
-**[patrimoine-app](https://github.com/MaximeFARRE/patrimoine-app)** · Next.js / TypeScript / SQLite
-
-Local-first personal and family wealth management application tracking accounts, investments, transactions, credits, cash flows, and asset allocation. Includes Bankin and Trade Republic imports, deterministic projections, Monte Carlo simulations, and stress tests. Full rewrite of the legacy PyQt6 [`portfolio-tracker`](https://github.com/MaximeFARRE/portfolio-tracker).
-
-`Next.js` `React` `TypeScript` `SQLite` `Tailwind CSS` `Recharts` `Vitest`
-
-<br>
-
-**[options-pricing-cpp](https://github.com/MaximeFARRE/options-pricing-cpp)** · C++17 *(Academic)*
-
-C++17 pricing library implementing Black-Scholes closed-form solutions, Monte Carlo simulation (with confidence intervals), and Cox-Ross-Rubinstein binomial trees for European vanilla, European digital, American, and Asian arithmetic options.
-
-`C++17` `Black-Scholes` `Monte Carlo` `CRR Binomial Tree`
-
-<br>
-
-### AI Workflows & Local Tooling
-
-**[agent-lab](https://github.com/MaximeFARRE/agent-lab)** · TypeScript / Local LLMs *(Experimental — V0.3)*
-
-Personal local laboratory for building, orchestrating, supervising, and evaluating AI agent workflows using open-weight models (`Ollama`). Currently implements sandboxed synthetic Git and documentation workflows, skills loading, SQLite run history, token metrics, and local hardware monitoring; live project automation remains intentionally gated.
-
-`TypeScript` `Ollama` `SQLite` `React` `Vite` `Playwright` `Sandboxing`
-
-<br>
-
-**[vibe-coding-reference](https://github.com/MaximeFARRE/vibe-coding-reference)** · Python / Developer Workflows *(Under simplification)*
-
-Local-first toolkit and research notes focused on code quality, token and context management, repository audits, testing, and verification in AI-assisted development. Currently being simplified around a lighter skills-based workflow.
-
-`Python` `AI-Assisted Development` `Skills` `Audits` `Local-First`
-
-<br>
-
-**CFA Learning Engine** · Python / Ollama *(Private · Experimental)*
-
-Experimental local study-engine project built around local financial reference material and local open-weight models. Currently covers document extraction benchmarks, structured source memory, and comparative `Ollama` model evaluations; interactive study modules are planned for later stages.
-
-`Python` `SQLite` `Ollama` `Document Extraction` `Model Benchmarking`
-
-<br>
-
-### Entrepreneurship & Side Projects
-
-**Numerus** · Occifloc *(Private)*
-
-Internal ERP and CRM built for Occifloc to handle commercial pipelines, quoting, orders, production tracking, client follow-ups, and operational workflow automation.
-
-`ERP` `CRM` `Business Automation` `Operations`
-
-<br>
-
-**[SportTrack](https://github.com/MaximeFARRE/SportTrack)** · Next.js / TypeScript / Supabase
-
-Multi-user endurance training platform for athletes and coaches with Strava synchronization, training load and injury-risk indicators (ATL/CTL/TSB, ACWR), session logging, and group planning calendars.
-
-`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Strava API`
-
-<br>
-
-**[bankin-patrimoine-extension](https://github.com/MaximeFARRE/bankin-patrimoine-extension)** · TypeScript / Chrome Extension
-
-Local browser extension exporting Bankin Web accounts, categories, and transactions into normalized JSON/CSV for personal wealth-tracking tools.
-
-`TypeScript` `Chrome Extension` `Local-First` `Personal Finance`
-
-<br>
-
----
-
-## Tools & Tech Stack
-
-*Tools and technologies I regularly use across my finance, web, and local AI projects:*
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Quantitative & Data**
-
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![skfolio](https://img.shields.io/badge/skfolio-2E5A88?style=flat-square)
-![Optuna](https://img.shields.io/badge/Optuna-4B7BEC?style=flat-square)
-
-**Web, APIs & Storage**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Workflow & Local AI**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-1F2328?style=flat-square&logo=ollama&logoColor=white)
-
-<br>
-
----
-
-## Interests
-
-`Asset Management` · `Quantitative Finance` · `Investment Research` · `Portfolio Construction` · `Financial Data Infrastructure` · `Local AI Agents` · `Automation` · `Entrepreneurship`
-
-<br>
-
----
-
-## GitHub Activity
-
-<div align="center">
+<!-- All visuals are hosted in this repository. No external widgets or tracking. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaximeFARRE&theme=github_dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaximeFARRE&theme=github">
-  <img alt="GitHub contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaximeFARRE&theme=github">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/identity-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/identity-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
+  <img src="assets/identity-light.svg" alt="Maxime Farré — Finance, data &amp; systems" width="100%">
 </picture>
 
-</div>
+Financial Engineering student at **ESILV Paris**, **Assistant Portfolio Manager intern at Acer Finance** in asset management & multi-management, and co-founder of **[Occifloc](https://occifloc.fr)**, a B2B textile customization company.
+
+My internship focuses on fund selection, asset allocation, risk analysis, backtesting and financial process automation.
+
+<sub>Paris, France · French (native) · English (professional) · AMF Certification</sub>
+
+**[Portfolio ↗](https://maxime-farre.xyz)** &nbsp; / &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/maxime-farre/)** &nbsp; / &nbsp; **[Email ↗](mailto:maxime@maxime-farre.xyz)**
 
 <br>
 
----
+<sub>SELECTED WORK / 01 · FLAGSHIP · ACTIVE V2</sub>
 
-## Contact
+## [Portfolio Engine ↗](https://github.com/MaximeFARRE/Portfolio-Engine)
 
-| | |
-| --- | --- |
-| **LinkedIn** | [linkedin.com/in/maxime-farre](https://www.linkedin.com/in/maxime-farre/) |
-| **Portfolio** | [maxime-farre.xyz](https://maxime-farre.xyz) |
-| **Email** | [maxime@maxime-farre.xyz](mailto:maxime@maxime-farre.xyz) |
+A local quantitative research terminal. Build portfolio strategies, explore allocations and test their robustness — from backtesting to walk-forward analysis and overfitting controls.
+
+[![Portfolio Engine V2: the real Strategy Lab interface showing a backtest calculated from synthetic test data.](assets/projects/portfolio-engine.png)](assets/projects/portfolio-engine.png)
+
+<sub>Actual application · Synthetic test data · Not investment performance</sub>
+
+<p><strong>Python · FastAPI · React · TypeScript</strong><br><sub>skfolio / Optuna / pandas / SQLite · Powered by Financial Data Engine</sub></p>
+
+<details>
+<summary>Research capabilities</summary>
+<p>Long-only backtesting, portfolio optimization, constrained allocation and strategy-parameter search, walk-forward analysis, stress tests and bootstrap validation. A SQLite experiment registry shared by the Python API, CLI, HTTP API and React interface.</p>
+</details>
 
 <br>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
-<sub>Financial Engineering Student · ESILV Paris · Assistant Portfolio Manager @ Acer Finance · Co-founder @ Occifloc</sub>
-</div>
+<sub>02 / FINANCIAL DATA · ACTIVE</sub>
+<h3><a href="https://github.com/MaximeFARRE/Financial-Data-Engine">Financial Data Engine ↗</a></h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/financial-data-dark.svg">
+  <img src="assets/projects/financial-data-light.svg" alt="Architecture diagram: macro and market data providers feed local DuckDB storage, exposed through Python and a CLI." width="100%">
+</picture>
+<p>A local macro &amp; market data layer. Collect, validate and serve time series from a reusable store.</p>
+<p><strong>Python · DuckDB · pandas</strong><br><sub>Provider APIs → local storage → research tools</sub></p>
+<details>
+<summary>Sources &amp; capabilities</summary>
+<p>Histories, metadata, available revisions, data health diagnostics and computed pandas indicators, decoupled from downstream applications.</p>
+<p>FRED / ALFRED, ECB, BIS, Eurostat, World Bank, Yahoo Finance, DBnomics, INSEE and EIA.</p>
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>03 / LOCAL AI · EXPERIMENTAL V0.3</sub>
+<h3><a href="https://github.com/MaximeFARRE/agent-lab">Agent Lab ↗</a></h3>
+<a href="assets/projects/agent-lab.png"><img src="assets/projects/agent-lab.png" alt="Actual Agent Lab interface in synthetic mode: a documentation workflow, its execution graph and event inspector." width="100%"></a>
+<p>A local sandbox for AI agent workflows, with execution graphs, supervision and observability. Experimental, using synthetic tasks.</p>
+<p><strong>TypeScript · Ollama · SQLite</strong><br><sub>React / Vite / Playwright</sub></p>
+<details>
+<summary>Scope &amp; observability</summary>
+<p>Synthetic Git and docs workflows, skills loading, SQLite run history, token metrics and local hardware monitoring. Real-project automation remains gated.</p>
+</details>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>04 / PERSONAL FINANCE</sub>
+<h3><a href="https://github.com/MaximeFARRE/patrimoine-app">Patrimoine App ↗</a></h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/patrimoine-dark.svg">
+  <img src="assets/projects/patrimoine-light.svg" alt="Concept diagram of Patrimoine App: accounts, investments and cash flows connect to a local wealth overview. No personal financial data is shown." width="100%">
+</picture>
+<p>Local-first wealth management for individuals &amp; families. Track assets and cash flows, import transactions and explore projections.</p>
+<p><strong>Next.js · TypeScript · SQLite</strong><br><sub>React / Tailwind CSS / Recharts / Vitest</sub></p>
+<details>
+<summary>Capabilities &amp; lineage</summary>
+<p>Accounts, investments, transactions, credits and allocation; Bankin and Trade Republic imports, deterministic projections, Monte Carlo simulations and stress tests.</p>
+<p>A full rewrite of the legacy PyQt6 <a href="https://github.com/MaximeFARRE/portfolio-tracker">portfolio-tracker</a>.</p>
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>05 / BUSINESS SOFTWARE · PRIVATE</sub>
+<h3>Numerus</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/numerus-dark.svg">
+  <img src="assets/projects/numerus-light.svg" alt="Workflow diagram of Numerus: quoting, orders and production. Private internal Occifloc software; no client data or application screenshot." width="100%">
+</picture>
+<p>Occifloc’s internal ERP &amp; CRM. Connect quoting, orders and production with commercial pipelines and operational automation.</p>
+<p><strong>ERP · CRM · Automation</strong><br><sub>Active · Private repository</sub></p>
+<details>
+<summary>Business workflows</summary>
+<p>Commercial pipelines, quoting, orders, production tracking, client follow-ups and operational workflow automation.</p>
+</details>
+
+</td>
+</tr>
+</table>
+
+<sub>Agent Lab: earlier workflow UI in synthetic mode. Other card visuals: architecture or workflow diagrams, not interface mockups.</sub>
+
+<br>
+
+<details>
+<summary><strong>More projects</strong> · Quant finance, developer tools &amp; training</summary>
+
+| Project | Focus |
+| :--- | :--- |
+| **[Options Pricing ↗](https://github.com/MaximeFARRE/options-pricing-cpp)** | C++17 · Academic pricing library: Black–Scholes, Monte Carlo & CRR trees; European, American, digital & Asian arithmetic options. |
+| **[Vibe Coding Reference ↗](https://github.com/MaximeFARRE/vibe-coding-reference)** | Python · AI-assisted development, code quality, context management, audits & verification. Being simplified around skills. |
+| **CFA Learning Engine** · Private | Python / SQLite / Ollama · Experimental document extraction, structured source memory & model evaluation. Study modules planned. |
+| **[SportTrack ↗](https://github.com/MaximeFARRE/SportTrack)** | Next.js / TypeScript / Supabase · Athlete & coach training platform, Strava sync, load indicators, session logs & group calendars. |
+| **[Bankin Extension ↗](https://github.com/MaximeFARRE/bankin-patrimoine-extension)** | TypeScript · Local Chrome extension exporting accounts, categories & transactions to normalized JSON / CSV. |
+
+</details>
+
+<br>
+
+<details>
+<summary><strong>Full toolkit</strong></summary>
+
+<p><strong>Languages</strong> &nbsp; Python / TypeScript / SQL / C++<br><strong>Quant &amp; data</strong> &nbsp; DuckDB / pandas / NumPy / SciPy / scikit-learn / Plotly / skfolio / Optuna<br><strong>Web &amp; storage</strong> &nbsp; React / Next.js / FastAPI / SQLite / PostgreSQL<br><strong>Workflow</strong> &nbsp; Git / GitHub Actions / Ollama</p>
+</details>
