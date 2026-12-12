@@ -1,24 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="416" viewBox="0 0 600 416" role="img" aria-labelledby="title desc">
-<title id="title">Financial Data Engine — architecture</title>
-<desc id="desc">Macro and market providers feed a local DuckDB store, exposed through Python and a CLI. Concept diagram, not an application screenshot.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Financial Data Engine — Architecture</title>
+<desc id="desc">44 macro and market data connectors feed a local versioned DuckDB store, serving Python, CLI, and Portfolio Engine.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="599" height="415" rx="10" fill="#101c22" stroke="#2d444d"/>
-<text x="32" y="42" fill="#a5bbc1" font-size="15" font-weight="500" letter-spacing="2">DATA ARCHITECTURE</text>
-<path d="M32 66H568" fill="none" stroke="#2d444d" stroke-width="2" />
-<path d="M32 362H568" fill="none" stroke="#2d444d" stroke-width="2" />
-<text x="32" y="390" fill="#a5bbc1" font-size="16" font-weight="400" >LOCAL STORAGE / SHARED RESEARCH FOUNDATION</text>
-<rect x="32" y="99" width="136" height="64" rx="12" fill="#101c22" stroke="#2d444d"/>
-<text x="100" y="138" fill="#edf5f5" font-size="22" font-weight="400" text-anchor="middle">Macro</text>
-<path d="M168 131L248 178" fill="none" stroke="#2d444d" stroke-width="2" />
-<rect x="32" y="186" width="136" height="64" rx="12" fill="#101c22" stroke="#2d444d"/>
-<text x="100" y="225" fill="#edf5f5" font-size="22" font-weight="400" text-anchor="middle">Markets</text>
-<path d="M168 218L248 178" fill="none" stroke="#2d444d" stroke-width="2" />
-<rect x="248" y="138" width="138" height="80" rx="12" fill="#19382f" stroke="#64d9b7"/>
-<text x="317" y="185" fill="#64d9b7" font-size="25" font-weight="600" text-anchor="middle">DuckDB</text>
-<path d="M386 178H432" fill="none" stroke="#64d9b7" stroke-width="2" />
-<rect x="432" y="138" width="136" height="80" rx="12" fill="#101c22" stroke="#2d444d"/>
-<text x="500" y="172" fill="#edf5f5" font-size="23" font-weight="500" text-anchor="middle">Python</text>
-<text x="500" y="198" fill="#a5bbc1" font-size="18" font-weight="400" text-anchor="middle">+ CLI</text>
-<text x="32" y="315" fill="#edf5f5" font-size="29" font-weight="500" letter-spacing="-0.5">Collect. Validate. Reuse.</text>
+<rect x="0.5" y="0.5" width="959" height="599" rx="14" fill="#0e1217" stroke="#26303d" stroke-width="1"/>
+<text x="36" y="46" fill="#e59a38" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="1.6">DATA INFRASTRUCTURE · LOCAL ENGINE</text>
+<text x="924" y="46" fill="#9aa5b4" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="end" letter-spacing="1">44 CONNECTORS · 1,464 ACTIVE SERIES</text>
+<path d="M36 68H924" fill="none" stroke="#26303d" stroke-width="1" />
+<path d="M36 538H924" fill="none" stroke="#26303d" stroke-width="1" />
+<text x="36" y="572" fill="#778294" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="0.8">DECOUPLED LOCAL STORAGE · VERSIONED OBSERVATIONS</text>
+<text x="924" y="572" fill="#778294" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="end" letter-spacing="0.8">ARCHITECTURE DIAGRAM</text>
+<rect x="36" y="98" width="368" height="86" rx="10" fill="#151b23" stroke="#26303d" stroke-width="1"/>
+<text x="54" y="132" fill="#f0f3f7" font-size="18" font-weight="600" >Central Banks &amp; Rates</text>
+<text x="54" y="159" fill="#9aa5b4" font-size="13" font-weight="400" >ECB · Fed · NY Fed · BoE · Bundesbank · BoJ · UST</text>
+<path d="M404 141 C436 141, 436 298, 468 298" fill="none" stroke="#354254" stroke-width="1.6" />
+<circle cx="404" cy="141.0" r="3" fill="#354254"/>
+<rect x="36" y="202" width="368" height="86" rx="10" fill="#151b23" stroke="#26303d" stroke-width="1"/>
+<text x="54" y="236" fill="#f0f3f7" font-size="18" font-weight="600" >Macro &amp; Liquidity</text>
+<text x="54" y="263" fill="#9aa5b4" font-size="13" font-weight="400" >FRED / ALFRED · BIS · Eurostat · World Bank · EIA</text>
+<path d="M404 245 C436 245, 436 298, 468 298" fill="none" stroke="#354254" stroke-width="1.6" />
+<circle cx="404" cy="245.0" r="3" fill="#354254"/>
+<rect x="36" y="306" width="368" height="86" rx="10" fill="#151b23" stroke="#26303d" stroke-width="1"/>
+<text x="54" y="340" fill="#f0f3f7" font-size="18" font-weight="600" >Factors &amp; Valuation</text>
+<text x="54" y="367" fill="#9aa5b4" font-size="13" font-weight="400" >Kenneth French · AQR · Shiller CAPE · Damodaran</text>
+<path d="M404 349 C436 349, 436 298, 468 298" fill="none" stroke="#354254" stroke-width="1.6" />
+<circle cx="404" cy="349.0" r="3" fill="#354254"/>
+<rect x="36" y="410" width="368" height="86" rx="10" fill="#151b23" stroke="#26303d" stroke-width="1"/>
+<text x="54" y="444" fill="#f0f3f7" font-size="18" font-weight="600" >Markets &amp; Volatility</text>
+<text x="54" y="471" fill="#9aa5b4" font-size="13" font-weight="400" >MSCI · Amundi · Cboe VIX / SKEW · VSTOXX · COT</text>
+<path d="M404 453 C436 453, 436 298, 468 298" fill="none" stroke="#354254" stroke-width="1.6" />
+<circle cx="404" cy="453.0" r="3" fill="#354254"/>
+<rect x="468" y="198" width="198" height="200" rx="14" fill="#241d12" stroke="#6b4a1e" stroke-width="1.5"/>
+<text x="567.0" y="240" fill="#e59a38" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="1.6">LOCAL STORE</text>
+<text x="567.0" y="290" fill="#f0f3f7" font-size="32" font-weight="700" text-anchor="middle">DuckDB</text>
+<path d="M492 312H642" fill="none" stroke="#6b4a1e" stroke-width="1" />
+<text x="567.0" y="342" fill="#9aa5b4" font-size="14" font-weight="500" text-anchor="middle">Point-in-time vintages</text>
+<text x="567.0" y="366" fill="#9aa5b4" font-size="14" font-weight="500" text-anchor="middle">Health &amp; QA checks</text>
+<circle cx="468" cy="298.0" r="4" fill="#e59a38"/>
+<circle cx="666" cy="298.0" r="4" fill="#e59a38"/>
+<path d="M666 298 C694 298, 696 210, 724 210" fill="none" stroke="#e59a38" stroke-width="2" />
+<rect x="724" y="146" width="200" height="128" rx="12" fill="#151b23" stroke="#354254" stroke-width="1"/>
+<text x="742" y="186" fill="#f0f3f7" font-size="18" font-weight="600" >Python API &amp; CLI</text>
+<text x="742" y="218" fill="#9aa5b4" font-size="14" font-weight="400" >pandas DataFrames</text>
+<text x="742" y="242" fill="#9aa5b4" font-size="14" font-weight="400" >Incremental sync &amp; search</text>
+<circle cx="724" cy="210.0" r="3.5" fill="#e59a38"/>
+<path d="M666 298 C694 298, 696 386, 724 386" fill="none" stroke="#e59a38" stroke-width="2" />
+<rect x="724" y="322" width="200" height="128" rx="12" fill="#151b23" stroke="#354254" stroke-width="1"/>
+<text x="742" y="362" fill="#f0f3f7" font-size="18" font-weight="600" >Portfolio Engine</text>
+<text x="742" y="394" fill="#9aa5b4" font-size="14" font-weight="400" >Macro Terminal views</text>
+<text x="742" y="418" fill="#9aa5b4" font-size="14" font-weight="400" >Backtesting &amp; optimizer</text>
+<circle cx="724" cy="386.0" r="3.5" fill="#e59a38"/>
 </g>
 </svg>

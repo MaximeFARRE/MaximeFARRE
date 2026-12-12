@@ -1,23 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="416" viewBox="0 0 600 416" role="img" aria-labelledby="title desc">
-<title id="title">Numerus — internal workflow</title>
-<desc id="desc">Quoting, orders and production for Occifloc. Workflow diagram only, with no client information or application screenshot.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Numerus — Internal ERP &amp; CRM Workflow</title>
+<desc id="desc">Quoting, orders, production tracking and operational automation for Occifloc. Workflow diagram only; no client data.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="599" height="415" rx="10" fill="#f4f7f8" stroke="#cfdddf"/>
-<text x="32" y="42" fill="#526972" font-size="15" font-weight="500" letter-spacing="2">BUSINESS WORKFLOWS</text>
-<path d="M32 66H568" fill="none" stroke="#cfdddf" stroke-width="2" />
-<path d="M32 362H568" fill="none" stroke="#cfdddf" stroke-width="2" />
-<text x="32" y="390" fill="#526972" font-size="16" font-weight="400" >OCCIFLOC / PRIVATE INTERNAL SOFTWARE</text>
-<text x="115" y="143" fill="#526972" font-size="18" font-weight="500" text-anchor="middle">01</text>
-<rect x="32" y="168" width="166" height="84" rx="12" fill="#f4f7f8" stroke="#cfdddf"/>
-<text x="115" y="218" fill="#142b33" font-size="23" font-weight="500" text-anchor="middle">Quoting</text>
-<path d="M198 210H217" fill="none" stroke="#087c68" stroke-width="2" />
-<text x="300" y="143" fill="#526972" font-size="18" font-weight="500" text-anchor="middle">02</text>
-<rect x="217" y="168" width="166" height="84" rx="12" fill="#f4f7f8" stroke="#cfdddf"/>
-<text x="300" y="218" fill="#142b33" font-size="23" font-weight="500" text-anchor="middle">Orders</text>
-<path d="M383 210H402" fill="none" stroke="#087c68" stroke-width="2" />
-<text x="485" y="143" fill="#526972" font-size="18" font-weight="500" text-anchor="middle">03</text>
-<rect x="402" y="168" width="166" height="84" rx="12" fill="#e0eeea" stroke="#087c68"/>
-<text x="485" y="218" fill="#087c68" font-size="23" font-weight="500" text-anchor="middle">Production</text>
-<text x="32" y="320" fill="#142b33" font-size="29" font-weight="500" letter-spacing="-0.5">From quote to production.</text>
+<rect x="0.5" y="0.5" width="959" height="599" rx="14" fill="#f7f8fa" stroke="#dce1e8" stroke-width="1"/>
+<text x="36" y="46" fill="#b4690e" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="1.6">INTERNAL ERP &amp; CRM · OCCIFLOC</text>
+<text x="924" y="46" fill="#525d6d" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="end" letter-spacing="1">PRIVATE PRODUCTION SOFTWARE</text>
+<path d="M36 68H924" fill="none" stroke="#dce1e8" stroke-width="1" />
+<path d="M36 538H924" fill="none" stroke="#dce1e8" stroke-width="1" />
+<text x="36" y="572" fill="#6b7688" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="0.8">CONFIDENTIAL B2B OPERATIONS · NO CLIENT DATA SHOWN</text>
+<text x="924" y="572" fill="#6b7688" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="end" letter-spacing="0.8">WORKFLOW DIAGRAM</text>
+<rect x="36" y="114" width="198" height="210" rx="12" fill="#ffffff" stroke="#dce1e8" stroke-width="1"/>
+<text x="56" y="152" fill="#6b7688" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" >01</text>
+<text x="56" y="198" fill="#111827" font-size="21" font-weight="600" >CRM &amp; Leads</text>
+<path d="M56 220H214" fill="none" stroke="#dce1e8" stroke-width="1" />
+<text x="56" y="252" fill="#525d6d" font-size="14" font-weight="400" >Client accounts,</text>
+<text x="56" y="276" fill="#525d6d" font-size="14" font-weight="400" >commercial pipeline</text>
+<path d="M238 219H262" fill="none" stroke="#b4690e" stroke-width="2" />
+<path d="M256 214L262 219L256 224" fill="none" stroke="#b4690e" stroke-width="2" />
+<rect x="266" y="114" width="198" height="210" rx="12" fill="#ffffff" stroke="#dce1e8" stroke-width="1"/>
+<text x="286" y="152" fill="#6b7688" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" >02</text>
+<text x="286" y="198" fill="#111827" font-size="21" font-weight="600" >Quoting</text>
+<path d="M286 220H444" fill="none" stroke="#dce1e8" stroke-width="1" />
+<text x="286" y="252" fill="#525d6d" font-size="14" font-weight="400" >Pricing engine,</text>
+<text x="286" y="276" fill="#525d6d" font-size="14" font-weight="400" >margin controls</text>
+<path d="M468 219H492" fill="none" stroke="#b4690e" stroke-width="2" />
+<path d="M486 214L492 219L486 224" fill="none" stroke="#b4690e" stroke-width="2" />
+<rect x="496" y="114" width="198" height="210" rx="12" fill="#ffffff" stroke="#dce1e8" stroke-width="1"/>
+<text x="516" y="152" fill="#6b7688" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" >03</text>
+<text x="516" y="198" fill="#111827" font-size="21" font-weight="600" >Orders</text>
+<path d="M516 220H674" fill="none" stroke="#dce1e8" stroke-width="1" />
+<text x="516" y="252" fill="#525d6d" font-size="14" font-weight="400" >Validation, proofs,</text>
+<text x="516" y="276" fill="#525d6d" font-size="14" font-weight="400" >payment tracking</text>
+<path d="M698 219H722" fill="none" stroke="#b4690e" stroke-width="2" />
+<path d="M716 214L722 219L716 224" fill="none" stroke="#b4690e" stroke-width="2" />
+<rect x="726" y="114" width="198" height="210" rx="12" fill="#fdf3e3" stroke="#dfb276" stroke-width="1.5"/>
+<text x="746" y="152" fill="#b4690e" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" >04</text>
+<text x="746" y="198" fill="#111827" font-size="21" font-weight="600" >Production</text>
+<path d="M746 220H904" fill="none" stroke="#dfb276" stroke-width="1" />
+<text x="746" y="252" fill="#525d6d" font-size="14" font-weight="400" >Workshop scheduling,</text>
+<text x="746" y="276" fill="#525d6d" font-size="14" font-weight="400" >fulfillment &amp; delivery</text>
+<rect x="36" y="376" width="888" height="114" rx="12" fill="#f1f3f6" stroke="#dce1e8" stroke-width="1"/>
+<text x="60" y="412" fill="#b4690e" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="1.6">SHARED OPERATIONAL LAYER</text>
+<text x="60" y="444" fill="#111827" font-size="21" font-weight="600" >End-to-end B2B execution from quote to workshop delivery.</text>
+<text x="60" y="470" fill="#525d6d" font-size="14" font-weight="400" >Automated follow-ups  ·  Margin &amp; cash-flow visibility  ·  Production status sync</text>
+<path d="M135 324V376" fill="none" stroke="#c4ccd8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M365 324V376" fill="none" stroke="#c4ccd8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M595 324V376" fill="none" stroke="#c4ccd8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M825 324V376" fill="none" stroke="#c4ccd8" stroke-width="1.4" stroke-dasharray="4 4"/>
 </g>
 </svg>

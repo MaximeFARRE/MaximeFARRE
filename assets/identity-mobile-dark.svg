@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="title desc">
-<title id="title">Maxime Farré</title>
-<desc id="desc">Finance, data &amp; systems. Personal technology portfolio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="264" viewBox="0 0 640 264" role="img" aria-labelledby="title desc">
+<title id="title">Maxime Farré — Financial Engineering &amp; Quantitative Systems</title>
+<desc id="desc">Asset management, financial data &amp; quantitative tooling. GitHub profile banner.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="639" height="259" rx="16" fill="#101c22" stroke="#2d444d"/>
-<text x="34" y="47" fill="#a5bbc1" font-size="15" font-weight="500" letter-spacing="3">PERSONAL PORTFOLIO</text>
-<text x="34" y="126" fill="#edf5f5" font-size="59" font-weight="600" letter-spacing="-3">Maxime Farré</text>
-<text x="34" y="178" fill="#a5bbc1" font-size="29" font-weight="400" >Finance, data &amp; systems.</text>
-<path d="M34 224H106" fill="none" stroke="#64d9b7" stroke-width="3" />
-<text x="552" y="47" fill="#64d9b7" font-size="18" font-weight="600" >MF /</text>
+<rect x="0.5" y="0.5" width="639" height="263" rx="14" fill="#0e1217" stroke="#26303d" stroke-width="1"/>
+<rect x="544" y="24" width="64" height="28" rx="7" fill="#241d12" stroke="#6b4a1e" stroke-width="1"/>
+<text x="576" y="43" fill="#e59a38" font-size="13" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="middle">MF</text>
+<text x="32" y="45" fill="#e59a38" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="1.6">FINANCIAL ENGINEERING · QUANT SYSTEMS</text>
+<text x="32" y="122" fill="#f0f3f7" font-size="56" font-weight="600" letter-spacing="-2.4">Maxime Farré</text>
+<text x="32" y="174" fill="#9aa5b4" font-size="24" font-weight="400" >Asset management, financial data &amp; tooling.</text>
+<path d="M32 228H108" fill="none" stroke="#e59a38" stroke-width="3" />
 </g>
 </svg>

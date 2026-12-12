@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
-<title id="title">Maxime Farré</title>
-<desc id="desc">Finance, data &amp; systems. Personal technology portfolio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-labelledby="title desc">
+<title id="title">Maxime Farré — Financial Engineering &amp; Quantitative Systems</title>
+<desc id="desc">Asset management, financial data &amp; quantitative tooling. GitHub profile banner.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="1199" height="289" rx="16" fill="#101c22" stroke="#2d444d"/>
-<text x="48" y="47" fill="#a5bbc1" font-size="15" font-weight="500" letter-spacing="3">PERSONAL PORTFOLIO</text>
-<text x="48" y="144" fill="#edf5f5" font-size="76" font-weight="600" letter-spacing="-3">Maxime Farré</text>
-<text x="48" y="198" fill="#a5bbc1" font-size="34" font-weight="400" >Finance, data &amp; systems.</text>
-<path d="M48 254H120" fill="none" stroke="#64d9b7" stroke-width="3" />
-<rect x="904" y="66" width="130" height="130" rx="18" fill="#101c22" stroke="#2d444d"/>
-<rect x="936" y="94" width="130" height="130" rx="18" fill="#101c22" stroke="#2d444d"/>
-<rect x="968" y="122" width="130" height="130" rx="18" fill="#101c22" stroke="#2d444d"/>
-<path d="M938 104H984" fill="none" stroke="#64d9b7" stroke-width="3" />
-<path d="M938 104L938 150" fill="none" stroke="#64d9b7" stroke-width="3" />
-<text x="1004" y="214" fill="#64d9b7" font-size="29" font-weight="500" >MF</text>
+<rect x="0.5" y="0.5" width="1199" height="271" rx="14" fill="#0e1217" stroke="#26303d" stroke-width="1"/>
+<path d="M840 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M884 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M928 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M972 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M1016 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M1060 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M1104 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M1148 26V246" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M820 44H1164" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M820 88H1164" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M820 132H1164" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M820 176H1164" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M820 220H1164" fill="none" stroke="#18202a" stroke-width="1" />
+<path d="M840 198 C895 190, 930 156, 982 140 C1034 124, 1084 114, 1148 92" fill="none" stroke="#e59a38" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M840 218 C898 206, 945 186, 995 174 C1048 162, 1094 156, 1148 144" fill="none" stroke="#354254" stroke-width="1.75" stroke-dasharray="5 5" stroke-linecap="round"/>
+<circle cx="840" cy="198" r="4" fill="#e59a38"/>
+<circle cx="982" cy="140" r="4" fill="#e59a38"/>
+<circle cx="1148" cy="92" r="4" fill="#e59a38"/>
+<rect x="1090" y="28" width="66" height="30" rx="7" fill="#241d12" stroke="#6b4a1e" stroke-width="1"/>
+<text x="1123" y="48" fill="#e59a38" font-size="14" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="middle">MF</text>
+<text x="1156" y="238" fill="#778294" font-size="12" font-weight="500" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" text-anchor="end" letter-spacing="1.4">PARIS · ESILV · AMF</text>
+<text x="48" y="45" fill="#e59a38" font-size="13" font-weight="600" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" letter-spacing="1.6">FINANCIAL ENGINEERING  ·  ASSET MANAGEMENT  ·  QUANTITATIVE SYSTEMS</text>
+<text x="48" y="136" fill="#f0f3f7" font-size="72" font-weight="600" letter-spacing="-2.4">Maxime Farré</text>
+<text x="48" y="188" fill="#9aa5b4" font-size="27" font-weight="400" >Asset management, financial data &amp; quantitative tooling.</text>
+<path d="M48 236H124" fill="none" stroke="#e59a38" stroke-width="3" />
 </g>
 </svg>
